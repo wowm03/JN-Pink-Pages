@@ -295,7 +295,7 @@ init 5 python:
             category=["Fears"],
             player_says=True,
             nat_says=False,
-            affinity_range=(jn_affinity.HAPPY, None),
+            affinity_range=(jn_affinity.NORMAL, None),
             location="classroom"
         ),
         topic_group=TOPIC_TYPE_NORMAL
@@ -585,7 +585,7 @@ init 5 python:
             category=["Life"],
             player_says=True,
             nat_says=False,
-            affinity_range=(jn_affinity.HAPPY, None),
+            affinity_range=(jn_affinity.NORMAL, None),
             location="classroom"
         ),
         topic_group=TOPIC_TYPE_NORMAL
@@ -615,6 +615,7 @@ label talk_wowm_nutakecompliments:
         "You are gorgeous.":
             n 4ccuemleex "G-{w=0.2}Gorgeous?!"
             n 4cwmwrl "W-{w=0.2}Where did that come from?!"
+            show natsuki 2cdlunl at jn_left
             menu:
                 "You did tell me to compliment you.":
                     n 1fbkwrl "S-{w=0.19}shut it!!"
@@ -661,7 +662,7 @@ label talk_wowm_nutakecompliments:
     n 4fbkgsl "Okay!{w=0.39}{nw}"
     extend 2cllunl " {fast}{cps=0}Okay okay okay{/cps}."
     n 2ccspol "...{w=0.5}Test over,{w=0.58}{nw}"
-    extend 2cdrpol " I get your point,"
+    extend 2cdrpol " I get your point,{w=0.6}{nw}"
     extend 5clltrl " maybe I {i}do{/i} struggle a little with compliments...{w=0.45}"
     n 2kcsaj "It's just...{w=0.47}"
     $ random_reply = renpy.random.randint(1, 2)
@@ -736,8 +737,8 @@ label talk_wowm_nutakecompliments:
             extend 2nsraj " or{w=0.39}{nw}"
             extend 1kcsem " 'They'll change their mind later.'"
             n 2kdrbg "It's easier to believe the bad stuff,{w=0.8}{nw}"
-            extend 2kklbo " since that's what I'm used to.{w=0.7}{nw}"
-            extend 2ccsfs " That's what feels {i}normal{/i}."
+            extend 2kklbo " since that's what I'm used to,{w=0.6}{nw}"
+            extend 2ccsfs " that's what feels normal."
             n 6tchsssbl "And my go-to response?"
             n 2kcsflesi "Hah..."
             n 2fdwfr "I get defensive,{w=0.5}{nw}"
@@ -752,7 +753,7 @@ label talk_wowm_nutakecompliments:
     n 2nlrpo "That's why compliments can be weird for me."
     n 7nwdfl "Maybe it's like that for you too."
     n 2uklaj "So tell me..."
-    show natsuki 7twmaweqm
+    show natsuki 7twmaweqm at jn_left
     jump reason_menu
 
 $ reason_page = 1
@@ -773,7 +774,7 @@ label reason_menu:
                 extend 6fcsaw " you {i}are{/i} worthy."
                 if Natsuki.isHappy(higher=False):
                     n 1cdreml "D-{w=0.14}don't make me say this twice."
-                if Natsuki.isEnamoured(higher=False):
+                if Natsuki.isEnamored(higher=False):
                     n 1cdreml "I don't know how to say it any plainer,{w=0.67} so just...{w=0.5} take it."
                 if Natsuki.isLove(higher=False):
                     n 1cdreml "I mean it."
@@ -781,7 +782,7 @@ label reason_menu:
                     n 1cdreml "You didn't have to do anything for that... {w=0.78}{nw}"
                     extend 1cdreml " you were already enough."
                     n 1cdreml "Don't act like my love fell on you out of nowhere, {w=0.67}{nw}"
-                    extend 1cdreml " you earned every bit."
+                    extend 1cdreml " [player],{w=0.3} you earned every bit."
                 jump after_reason_menu
 
             "I'm afraid of the expectations that come with accepting it.":
@@ -818,25 +819,82 @@ label reason_menu:
             "I think other people are better than me.":
                 $ persistent._wowmtopics["no_recieve_complimens"] = "true"
                 n 2kcssr "Yeah...{w=0.34} I get that."
-                n 6cdwsf "You look at everyone else and feel like you don't measure up."
+                n 6cdwsf "You look at everyone else and feel like you don't measure up,{w=0.87}{nw}"
+                extend 3ccsfl " like there's some scoreboard you're always losing on."
+                n 4cwdfl "That's not true,{w=0.6} by the way."
+                n 1cnmgs "Being the best at something isn't why anyone listens to you.{w=0.5}{nw}"
+                if Natsuki.isHappy(higher=False):
+                    n 2ccseml "A-{w=0.14}and don't go arguing with me about it either."
+                    n 2fsqss "I'm right and you know it."
+                if Natsuki.isEnamored(higher=False):
+                    n 4kwmss "You don't have to win some invisible contest to matter to me."
+                if Natsuki.isLove(higher=False):
+                    n 3ccsaj "I mean it."
+                    n 6tdtaw "You think I picked you because you scored highest?{w=0.67}"
+                    n 4kwmss "I picked you because you're {i}you{/i}."
+                    n 2ccspof "I wouldn't trade that for anybody else's best day."
                 jump after_reason_menu
 
-            "I fear they'd manipulate me.":
+            "I fear it'll be used against me later.":
                 $ persistent._wowmtopics["no_recieve_complimens"] = "true"
                 n 2cnmfl "Ugh,{w=0.3} yeah."
                 n 2kcsfl "A really valid fear,{w=0.56} sadly."
                 n 1csrem "If nice words came with strings before...{w=0.82}{nw}"
                 extend 2kcsun " trusting them's gonna be hard."
+                n 2cslsr "You're gonna keep waiting for the shoe to drop,{w=0.78}{nw}"
+                extend 4ccsun " the 'but'{w=0.5}{nw}"
+                extend 2csrsr " whenever someone's kind to you."
+                n 4kcsfl "So I get why you'd think that way."
                 n 3cwdfl "But that's not your fault at all,{w=0.56} got it?"
+                if Natsuki.isHappy(higher=False):
+                    n 6fwmunl "A-{w=0.14}and for the record?{w=0.5} I'm not them."
+                    n 6fwmunl "You should get used to how {i}I{/i} think more,{w=0.67}"
+                    extend 7csgct " for obvious reasons."
+                    n 2uchgn "Ehehe!"
+                if Natsuki.isEnamored(higher=False):
+                    n 4kwmfl "I'm not keeping score,{w=0.5} nor am I saving this up to throw back at you."
+                    n 2ccsfllsbl "I mean the things I say.{w=0.59}{nw}"
+                    extend 4nslawl " Soo...{w=0.4}{nw}"
+                    n 2fchbgl "Seems more worth it to spend more time with me and get used to this,{w=0.9}{nw}"
+                    extend 7tsgts " huh?"
+                    n 3fchcsl "Ehehe!"
+                if Natsuki.isLove(higher=False):
+                    n 1fcufsl "I mean it."
+                    n 2usrem "I don't do stuff like strings,{w=0.7}{nw}"
+                    extend 2cupaw " or traps,{w=0.47}{nw}"
+                    extend 6ccsfl " or whatever."
+                    n 4cdrajl "When I say something nice to you...{w=0.7}{nw}"
+                    extend 2fcseml " it's 'cause I really{w=0.6}{nw}"
+                    extend 4ksrssl " {i}really{/i}{w=0.3}{nw}"
+                    extend 3ccsfsl " mean it."
+                    n 3kwmbgl "You of all people should know that you don't have to earn my kindness back."
+                    n 1knmsml "You're safe here,{w=0.56} alright?"
                 jump after_reason_menu
 
             "I have low self-worth.":
                 $ persistent._wowmtopics["no_recieve_complimens"] = "true"
                 n 3kcssf "I feel that one too."
                 n 3nsrfl "When you don't believe you deserve good things...{w=0.87}{nw}"
-                extend 4nplsr " compliments just feel wrong."
+                extend 4ccssr " compliments just sound fake like it got handed to the wrong person."
                 n 4fnmaw "But you {i}do{/i} deserve good things."
                 n 4kwmss "I know it's hard to believe,{w=0.6} but it's true."
+                if Natsuki.isHappy(higher=False):
+                    n 2clleml "D-{w=0.14}don't make me get the whiteboard out."
+                if Natsuki.isEnamored(higher=False):
+                    n 2ksqss "You don't have to feel it immediately yet."
+                    n 3fchgn "Just don't argue with me if I keep saying it."
+                if Natsuki.isLove(higher=False):
+                    n 2kcsbg "I mean it."
+                    n 7csgss "I see all of you,{w=0.57}{nw}"
+                    extend 3fwltsl " like every day,{w=0.5} after all."
+                    n 6fcsbsl "So I'll keep saying what's true about you until it sticks in your cu-{w=0.9}{nw}"
+                    n 6uskemfesh "...!"
+                    n 3klremfess "I mean,{w=0.4}{nw}"
+                    extend 4ccsgsf " your stubborn head!"
+                    n 2ckrdvl "You can doubt it all you want,{w=0.67}{nw}"
+                    extend 2fchgnl " but I'll just keep being right about you.{w=0.7}"
+                    extend 4uwlfsl " So let me."
+                    n 4cbkwrf " W-{w=0.13}we don't say say a word about just now,{w=0.9} got that?!"
                 jump after_reason_menu
 
             "I recieve them just fine!":
@@ -848,6 +906,12 @@ label reason_menu:
                 extend 4twdgs " accept them?"
                 n 2nslpo "Here I am pouring my heart out about how hard it is..."
                 n 3fcsbs "And you're just like{w=0.67} 'Nah, I'm good.'"
+                if Natsuki.isEnamoured(higher=False):
+                    n 5cklbg "T-{w=0.14}teach me your ways sometime,{w=0.5} would you?"
+                if Natsuki.isLove(higher=False):
+                    n 2kwmsm "..."
+                    n 2kcsbg "I'm glad.{w=0.5} One of us should find it easy."
+                    n 1cwrgn "So take the win...{w=0.4} for both of us."
                 #$ persistent._wowmtopics["wowmi_playa_complimen_noprob"] = "true"
                 jump after_reason_menu
 
@@ -1040,7 +1104,7 @@ init 5 python in vent:
                 category=["Emotions"],
                 player_says=True,
                 nat_says=False,
-                affinity_range=(store.jn_affinity.HAPPY, None),
+                affinity_range=(store.jn_affinity.NORMAL, None),
                 location="classroom"
             ),
             topic_group=store.TOPIC_TYPE_NORMAL
