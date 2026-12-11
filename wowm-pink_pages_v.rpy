@@ -938,7 +938,7 @@ label reason_menu:
                 $ persistent._wowmtopics["no_recieve_complimens"] = "true"
                 n 3kcssf "I feel that one too."
                 n 3nsrfl "When you don't believe you deserve good things...{w=0.87}{nw}"
-                extend 4ccssr " compliments just sound fake like it got handed to the wrong person."
+                extend 4ccssr " compliments just sound fake,{w=0.6} like it got handed to the wrong person."
                 n 4fnmaw "But you {i}do{/i} deserve good things."
                 n 4kwmss "I know it's hard to believe,{w=0.6} but it's true."
                 if Natsuki.isHappy(higher=False):
@@ -990,9 +990,9 @@ label after_reason_menu:
         extend 4uwmss " you're not alone in this,{w=0.45} okay?"
         n 5ckrdv "I'm not exactly great at this either."
         n 7ndraw "Whatever your reason is...{w=0.56}{nw}"
-        extend 4kwmbg " It's valid."
-        n 2csrdvsbl "I know I'm not the easiest person to talk to."
-        n 4cwdem "But I do listen."
+        extend 4kwmbg " it's valid."
+        n 2csrdvsbl "I know I'm not the easiest person to talk to,{w=0.9}{nw}"
+        extend 4cwdem " but I do listen."
         n 4kwmbg "So don't sit on this stuff by yourself,{w=0.78} got it?"
         if Natsuki.isHappy(higher=False):
             n 2clrssl "A-{w=0.14}and for the record..."
@@ -1010,10 +1010,10 @@ label after_reason_menu:
         if Natsuki.isLove(higher=False):
             $ chosen_endearment = jn_utils.getRandomEndearment()
             n 4knmss "You don't have to carry this alone anymore.{w=0.6}"
-            extend 3csqbgl " That's what I'm here for,{w=0.5} [chosen_endearment]{w=0.35}{nw}"
+            extend 3csqbgl " That's what I'm here for,{w=0.5} [chosen_endearment],{w=0.35}{nw}"
             extend 6uchsmf " and I'm not going anywhere!"
-            n 1kwmssl "So lean on me sometimes,{w=0.5}"
-            extend 2ksgcsl " okay? [player]?"
+            n 1kwmssl "So lean on me sometimes,{w=0.5}{nw}"
+            extend 2ksgcsl " okay?{w=0.2} [player]?"
 
     elif persistent._wowmtopics.get("no_recieve_complimens") == "false":
         #n 2ccspolesd "..."
