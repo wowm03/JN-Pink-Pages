@@ -999,20 +999,50 @@ label after_reason_menu:
             extend 2cchsm " I don't think any less of you for it."
         #n 3uchfs "And I'm here if you ever want to talk about it."
         if Natsuki.isEnamored(higher=False):
-            n 2kwmss "It's...{w=0.4} kind of nice, actually."
-            n 4fchgn "Knowing we're the same about this."
-            n 2ccssm "Makes it feel...{w=0.4}{nw}"
-            extend 4kwmbgl " less lonely."
-            n 2clrsl "..."
-            n 1cdreml "Anyway,{w=0.5} you've got me now.{w=0.5} That's the point."
+            $ chosen_tease = jn_utils.getRandomTease()
+            n 2ndraj "It's...{w=0.4} kind of nice, actually."
+            n 4nkrss "Knowing we're the same about this."
+            n 7ctltr "Makes it feel...{w=0.4}{nw}"
+            extend 3clrcs " less lonely."
+            n 1cdwpol "..."
+            n 2clrbgl "A-{w=0.3}anyway,{w=0.5} you've got me now,{w=0.6} and I've got you now.{w=0.5}{nw}"
+            extend 4fchnvl " That's all I need,{w=0.6} [chosen_tease]."
+        if Natsuki.isLove(higher=False):
+            $ chosen_endearment = jn_utils.getRandomEndearment()
+            n 4knmss "You don't have to carry this alone anymore.{w=0.6}"
+            extend 3csqbgl " That's what I'm here for,{w=0.5} [chosen_endearment]{w=0.35}{nw}"
+            extend 6uchsmf " and I'm not going anywhere!"
+            n 1kwmssl "So lean on me sometimes,{w=0.5}"
+            extend 2ksgcsl " okay? [player]?"
 
     elif persistent._wowmtopics.get("no_recieve_complimens") == "false":
         #n 2ccspolesd "..."
         n 4fsqsm "Geez...{w=0.3} "
-        extend 7twmbg " must be nice being smug about it,{w=0.67} eh?{w=0.6}{nw}"
+        extend 3tsqss " look at you,{w=0.47} smug as anything.{w=0.6}"
+        n 7twmbg "Must be nice being smug about it,{w=0.67} eh?{w=0.6}{nw}"
         extend 3fsqsm " Not having to struggle with compliments."
-        n 3tlrss "I'm not gonna lie-"
-        extend 2ccspo " Part of me is jealous.{w=0.56}"
-        extend 4usgct " But mostly,{w=0.3} I'm just glad.{w=0.5}{nw}"
+        n 1fkldv "Good for you,{w=0.4}{nw}"
+        extend 7nsqaj " not needing to do the whole...{w=0.67}{nw}"
+        extend 6ntlfl " bracing for the catch,{w=0.5}{nw}"
+        extend 3csqbl " thing."
+        if Natsuki.isHappy(higher=False):
+            n 2ccspo "D-{w=0.14}don't go getting a big head about it."
+
+        if Natsuki.isEnamored(higher=False):
+            n 2ndrss "It's honestly kind of a relief."
+            n 4cchts "Means I don't have to worry about you taking mine the wrong way."
+            n 1cdwdv "That's...{w=0.4} a nice thought,{w=0.5} actually."
+
+        if Natsuki.isLove(higher=False):
+            $ chosen_endearment = jn_utils.getRandomEndearment()
+            n 2cdrss "I'm glad you don't have to carry what I do with this.{w=0.6}"
+            n 2usgsm "That's a good thing,{w=0.85}{nw}"
+            extend 4kcsbg " a really...{w=0.4} good thing."
+            n 1cwmbgl "So...{w=0.5} promise me you'll keep accepting the words I mean,{w=0.9} alright?"
+            extend 5cdrbll " Even if they're clumsy sometimes."
+            n 2fchsml "That's all I need,{w=0.56} [chosen_endearment]."
+        #n 3tlrss "I'm not gonna lie-"
+        #extend 2ccspo " Part of me is jealous.{w=0.56}"
+        #extend 4usgct " But mostly,{w=0.3} I'm just glad.{w=0.5}{nw}"
 
     return
