@@ -213,14 +213,14 @@ label talk_wowm_judgemento:
 
         if persistent._wowmtopics.get("wowmi_playa_judged") == "false":
             n 1kcsss "I know you would."
-            n 2ccsbsl "You're my [player],{w=0.67} after all."
+            n 2ccsbsl "You're my [player],{w=0.47} after all."
             n 4knmbg "I'm really glad that no one's judging you unfairly."
             n 2kwmaj "Just know that if anything happens..."
             n 4kwrsm "I'm here,{w=0.4} okay?"
             extend 2kcsbgl " I'll always be here for you."
             n 6cwdbg "And!{w=0.28}{nw}"
 
-        extend 3uchbg " I'll always, {b}always{/b} have your back!"
+        extend 3uchbg " I'll always,{w=0.4} {b}always{/b} have your back!"
         n 1knmbgl "...You're exactly that kind of person for me."
         n 4usrfll "That's...{w=0.3}{nw}"
         extend 3fcsbgf " that's why what I feel for you is real."
@@ -599,7 +599,7 @@ label talk_wowm_nutakecompliments:
         extend " 5 times already?"
         n "Either you just really wanna compliment me...{w=0.8}{nw}"
         extend " or "
-        
+
     elif get_topic("talk_wowm_nutakecompliments").shown_count > 0:
         n 2tnmsleqm "{cps=21}Eh...?{/cps}"
         n 3tsgbg "This again?"
