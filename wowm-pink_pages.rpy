@@ -79,7 +79,7 @@ label talk_wowm_judgemento:
     n 6nslaj "I don't like horror manga.{w=0.5}{nw} "
     extend 3ksgss "Doesn't mean horror manga is bad.{w=0.7}{nw}"
     extend 3ckrpo " It's just not for me."
-    n 6ccsss "See how easy that is? People act like disliking something means it's objectively garbage."
+    n 6ccsss "See how easy that is?{w=0.5} People act like disliking something means it's objectively garbage."
     n 1knmaj "You don't have to like what I like."
     n 2flraj "Just don't be a jerk about things you haven't even tried."
     n 2fcssf "..."
@@ -105,18 +105,18 @@ label talk_wowm_judgemento:
             $ persistent._wowmtopics["wowmi_playa_judged"] = "true"
             n 1fsqpu "..."
             n 3cslup "Shucks..."
-            n 3cchsmean "Tell me their name, I'll settle this for you."
+            n 3cchsmean "Tell me their name,{w=0.5} I'll settle this for you."
             n 2ksremesi "Hah..."
             n 2ksrsf "I know...{w=0.4}{nw}"
             extend 3kdwemeso " I can't exactly do anything about that."
             n 6cwdaweex "{b}But!{/b}{w=0.2}{nw}"
             extend 3fcsgs " And this is a {i}big{/i} but!"
             n 3kcspuesi "..."
-            n 3knmpo "I get it, I really do."
+            n 3knmpo "I get it,{w=0.5} I really do."
             n 3fllem "People judge for the dumbest reasons."
-            n 6fcsgs "And half the time, they don't even {i}know{/i} you."
+            n 6fcsgs "And half the time,{w=0.45} they don't even {i}know{/i} you."
             n 3cdlem "They just see something or hear something and make up their mind."
-            n 4fsgaj "But here's the thing, okay?"
+            n 4fsgaj "But here's the thing,{w=0.4} okay?"
             n 6cnmfl "Their opinions don't define you."
             n 2cdrss "It took me a while to figure that out.{w=0.65}"
 
@@ -139,13 +139,13 @@ label talk_wowm_judgemento:
                 n 4fwdgsl "So stand proud!{w=0.4}{nw}"
                 extend 2fnmaj " And don't let the parrots get to you,{w=0.6}{nw}"
                 extend 4kwmss " okay?"
-                n 2ccstr "Plus, they're not worth your time."
+                n 2ccstr "Plus,{w=0.2} they're not worth your time."
                 n 2csgssl "You know who is?"
-                n 6fcsdvf "That's right, none other but {i}me{/i}."
+                n 6fcsdvf "That's right,{w=0.4} none other but {i}me{/i}."
                 n 7uchbgf "Ehehe."
                 n 7nslss "And...{w=0.3}{nw}"
                 extend 3ccsaj " seriously,{w=0.5}{nw}"
-                extend 7fchbgean " let me note down their name, IP address, crimes and all that."
+                extend 7fchbgean " let me note down their name,{w=0.69} IP address,{w=0.3} crimes and all that."
                 n 3fwlbg "So I can show them what my hands can do."
 
             elif Natsuki.isEnamored(higher=True):
@@ -168,7 +168,7 @@ label talk_wowm_judgemento:
                 n 2ccsup "..."
                 n 2cdrsl "Those people...{w=0.4}{nw}"
                 extend 4fsqfl " they have no right to judge you."
-                n 6cwdsc "So don't you dare go thinking it's your fault, okay?"
+                n 6cwdsc "So don't you dare go thinking it's your fault,{w=0.9} okay?"
                 n 3fslfl "You don't deserve to be judged."
                 n 3ccsfl "I mean it."
                 n 4fwlss "Don't let the parrots win."
@@ -194,7 +194,7 @@ label talk_wowm_judgemento:
             n 6kcsss "Sometimes just saying{w=0.7}{nw} "
             extend 3fsqem "'hey, that's not cool!'{w=0.7}{nw} "
             extend 2ccssg "is enough."
-            n 3kdwss "Check in with them afterwards, too."
+            n 3kdwss "Check in with them afterwards,{w=0.7} too."
             n 4fnmbg "Let them know you see what's happening and you don't agree with it."
             n 2ndwsf "..."
             n 2kchbg "I wish someone did that for me."
@@ -213,10 +213,10 @@ label talk_wowm_judgemento:
 
         if persistent._wowmtopics.get("wowmi_playa_judged") == "false":
             n 1kcsss "I know you would."
-            n 2ccsbsl "You're my [player], after all."
+            n 2ccsbsl "You're my [player],{w=0.67} after all."
             n 4knmbg "I'm really glad that no one's judging you unfairly."
             n 2kwmaj "Just know that if anything happens..."
-            n 4kwrsm "I'm here, okay?"
+            n 4kwrsm "I'm here,{w=0.4} okay?"
             extend 2kcsbgl " I'll always be here for you."
             n 6cwdbg "And!{w=0.28}{nw}"
 
@@ -224,13 +224,13 @@ label talk_wowm_judgemento:
         n 1knmbgl "...You're exactly that kind of person for me."
         n 4usrfll "That's...{w=0.3}{nw}"
         extend 3fcsbgf " that's why what I feel for you is real."
-        n 4kwmssl "Because you're not one of the parrots."
+        n 4kwmssl "Because you're not just one of the parrots."
         n 4fklbgl "I know what you feel for me is real too."
-        n 6fcsbsf "I mean{w=0.25}, you come here practically screaming about how much you love me every single day, {w=0.7}{nw}"
+        n 6fcsbsf "I mean,{w=0.25} you come here practically screaming about how much you love me every single day, {w=0.7}{nw}"
         extend 3fsqdvl "ehehe."
         n 4kwmbgl "So when I say 'I love you'?...{w=0.5}{nw}"
-        extend 4kcssmf " I actually mean it, [chosen_endearment]."
-        n 4nwmbgfeaf "...Love you too, [chosen_tease]."
+        extend 4kcssmf " I actually mean it,{w=0.56} [chosen_endearment]."
+        n 4nwmbgfeaf "...Love you too,{w=0.49} [chosen_tease]."
 
     elif Natsuki.isEnamored(higher=True):
         if persistent._wowmtopics.get("wowmi_playa_judged") == "true":
@@ -239,13 +239,13 @@ label talk_wowm_judgemento:
             n 2fcsbgl "I'll give them a piece of my mind."
             n 7fwldv "And maybe a piece of my fist if they {i}really{/i} push it."
             n 3fchbg "Haha!"
-            n 2cllss "Alright, I just meant that figuratively."
-            n 4tnmsg "But you get what I mean, right?"
+            n 2cllss "Alright,{w=0.3} I just meant that figuratively."
+            n 4tnmsg "But you get what I mean,{w=0.58} right?"
             n 2fchbg "I've got your back."
         if persistent._wowmtopics.get("wowmi_playa_judged") == "false":
             n 2tchbg "I'm pretty sure you'd do that for me too."
             n 1kcsss "I just know it."
-            n 2udlbg "Plus, I don't think you just repeat what everyone else says."
+            n 2udlbg "Plus,{w=0.3} I don't think you just repeat what everyone else says."
             n 4ccsfll "That's...{w=0.3}{nw}"
             extend 5cdrfll " part of why I like having you around so much."
             n 2cwmeml "So...{w=0.3} thanks for being you,{w=0.5}{nw} "
@@ -257,14 +257,14 @@ label talk_wowm_judgemento:
         if persistent._wowmtopics.get("wowmi_playa_judged") == "true":
             n 2csrfl "Those people can be so irritating sometimes."
             n 2fcsup "Acting like they've got everything figured out."
-            n 4cwmaj "You're above that, okay?"
+            n 4cwmaj "You're above that,{w=0.34} okay?"
         if persistent._wowmtopics.get("wowmi_playa_judged") == "false":
             n 2clrfl "Still though...{w=0.5}{nw}"
             extend 2ccssf " it's so wild to me how fast people make up their minds."
             n 6ftrem "One rumor and suddenly the world's upside down."
             n 3cllss "I think you're the opposite of that."
         n 2tlraj "That's just the kind of person I think you are."
-        n 7tsqbg "That's kinda rare, you know?"
+        n 7tsqbg "That's kinda rare,{w=0.5} you know?"
         n 2nsraj "So...{w=0.5} "
         extend 2nsqbg "yeah."
         n 2cnmaj "Keep staying this way,{w=0.5}{nw}"
@@ -272,18 +272,18 @@ label talk_wowm_judgemento:
 
     else:
         if persistent._wowmtopics.get("wowmi_playa_judged") == "true":
-            n 2cslem "It's just... how people are sometimes."
+            n 2cslem "It's just...{w=0.5} how people are sometimes."
             n 4cplsl "I'm sorry that you're being judged."
             n 4cnmss "It'll get better,{w=0.5}{nw}"
             extend 2kwlsm " I'm sure of it."
         if persistent._wowmtopics.get("wowmi_playa_judged") == "false":
-            n 2twmfl "But... you're not like those parrots, are you?"
-            n 4cdlem "I mean... you wouldn't just judge something without trying it first{w=0.5}, right?"
+            n 2twmfl "But...{w=0.4} you're not like those parrots,{w=0.7} are you?"
+            n 4cdlem "I mean...{w=0.6} you wouldn't just judge something without trying it first{w=0.5}, right?"
             n 2cdrfl "And you're not the type to just repeat what other people say without thinking,"
             n 4tsqfl "... right?"
             n 2nsrun "..."
             n 2nsrtr "Just checking."
-    return
+    jump ch30_loop
 
 init 5 python:
     registerTopic(
@@ -304,7 +304,7 @@ init 5 python:
 label talk_wowm_aascari:
     if get_topic("talk_wowm_aascari").shown_count > 0:
         n 7tdtaj "Huh...?"
-        n 3tsqfl "Hey... didn't we talk about this already?"
+        n 3tsqfl "Hey...{w=0.4} didn't we talk about this already?"
         n 3csrpo "..."
         n 2ccspo "Hmph...{w=0.35}{nw}"
         extend 2nwmpo " fine...{w=0.4}{nw}"
@@ -350,16 +350,16 @@ label talk_wowm_aascari:
         "Yes.":
             $ persistent._wowmtopics["wowmi_liky_playa_horra"] = "likes"
             n 1tnmpu "..."
-            n 2nllaj "Okay, so..."
+            n 2nllaj "Okay,{w=0.3} so..."
             n 2kchbgesd "I don't get it."
-            extend 2ksrssess " Like, at all."
+            extend 2ksrssess " Like,{w=0.2} at all."
             n 2nchgn "But you do you!"
             n 4nslss "I just...{w=0.35}{nw}"
             extend 2ccsdveso " don't understand how anyone enjoys being scared."
             n 2ckraj "But I mean...{w=0.45}{nw}"
             extend 2nsqbg " I'm not gonna judge you for it."
             if get_topic("talk_wowm_judgemento").shown_count > 0:
-                n 7ttlss "That would make me a hypocrite, wouldn't it?"
+                n 7ttlss "That would make me a hypocrite,{w=0.7} wouldn't it?"
                 n 3tchbselg "After everything I just said about people judging stuff they don't like."
 
             else:
@@ -375,21 +375,21 @@ label talk_wowm_aascari:
         "No.":
             $ persistent._wowmtopics["wowmi_liky_playa_horra"] = "dislikes"
             n 4uspskeex "For real?!{w=0.5}"
-            n 4uwdgsedz "Like, you're not just saying that?"
+            n 4uwdgsedz "Like,{w=0.12} you're not just saying that?"
             n 4kctbg "I thought I was the only one!"
             n 1nchlg "This is so nice."
-            n 3fkrbg "Finally, someone with actual taste."
+            n 3fkrbg "Finally,{w=0.2} someone with actual taste."
             n 2fcsbg "You have no idea how refreshing this is."
             n 2cuppo "Because I'm {i}so{/i} done with people trying to convince me to watch scary stuff."
             n 3fnmbg "You and me?{w=0.35}{nw}"
-            extend 3uchgnedz " {i}We{/i} can watch something actually good."
+            extend 3uchgnedz " {i}We{/i}{w=0.4} can watch something actually good."
 
     if Natsuki.isLove(higher=True):
         $ chosen_tease = jn_utils.getRandomTease()
         $ chosen_endearment = jn_utils.getRandomEndearment()
         n 2tsqpu "..."
         show natsuki 2tsqsm at jn_center
-        n 3fkrbgl "And wow, you're{w=0.45}{nw}"
+        n 3fkrbgl "And wow,{w=0.5} you're{w=0.45}{nw}"
         extend 4fcsawl " {i}suuucchh{/i}{w=0.35}{nw}"
         extend 7tsgssl " a [chosen_endearment] for asking,{w=0.5}{nw}"
         extend 3uchgnl " ehehe."
@@ -401,17 +401,17 @@ label talk_wowm_aascari:
         if persistent._wowmtopics.get("wowmi_liky_playa_horra") == "likes":
             n 3nslpo "...{w=0.5}"
             n 7tdtpu "Why did you ask that initially anyway?{w=0.35}"
-            n 3fchbgean "I swear, if you're planning to make me watch one with you."
+            n 3fchbgean "I swear,{w=0.4} if you're planning to make me watch one with you."
             n 7tsgsm "But...{w=0.35}{nw}"
             extend 3fchgn " pretty sure you just wanna know more about me,{w=0.5}{nw}"
             extend 3uchsml " ehehe."
-            n 4flrpol "It better be that, or else.{w=0.35}"
+            n 4flrpol "It better be that,{w=0.6} or else.{w=0.35}"
         elif persistent._wowmtopics.get("wowmi_liky_playa_horra") == "dislikes":
-            n 2uchbg "Glad you're on the same page with me, though."
+            n 2uchbg "Glad you're on the same page with me,{w=0.9} though."
             n 4fspsm "We're on the same team!"
             extend 2fcsctl " As we should be, {w=0.4}{nw}"
             extend 2nchgnl "ehehe."
-        n 2fwlbgl "Love you too, [chosen_tease]."
+        n 2fwlbgl "Love you too,{w=0.4} [chosen_tease]."
 #maybe add the persistent thing haha
     elif Natsuki.isEnamored(higher=True):
         if persistent._wowmtopics.get("wowmi_liky_playa_horra") == "likes":
@@ -423,20 +423,20 @@ label talk_wowm_aascari:
             extend 7fwlgn " yeah?{w=0.7}"
             n 2uchlg "Ehehe!"
         elif persistent._wowmtopics.get("wowmi_liky_playa_horra") == "dislikes":
-            n 4fwdbg "Now what you up for, huh?{w=0.4}{nw}"
+            n 4fwdbg "Now what you up for,{w=0.6} huh?{w=0.4}{nw}"
             extend 3fchgn " Hehe!"
-            n 4fbklg "You probably can't tell, but I'm literally bouncing in my seat right now!"
+            n 4fbklg "You probably can't tell,{w=0.7} but I'm literally bouncing in my seat right now!"
             n 2cchgn "Ehehe!"
-        n 2fchbgl "You're sweet for asking at first, though."
+        n 2fchbgl "You're sweet for asking at first,{w=0.9} though."
         n 2clrpo "Most people just tell me I'm being a baby about it."
         n 4ndrbo "So...{w=0.5}{nw}"
         extend 2uchnv " thanks for asking."
         n 4uwmbg "It's nice that you actually want to know about what I think."
-        n 2uchsm "That means a bunch! Ehehe."
+        n 2uchsm "That means a bunch!{w=0.6} Ehehe."
 
     elif Natsuki.isHappy(higher=True):
         if persistent._wowmtopics.get("wowmi_liky_playa_horra") == "likes":
-            n 2tdtca "You're not gonna try and make me watch one, are you?"
+            n 2tdtca "You're not gonna try and make me watch one,{w=0.9} are you?"
             n 2csltr "Cause that's a hard no."
         elif persistent._wowmtopics.get("wowmi_liky_playa_horra") == "dislikes":
             n 2fcsfl "Thank{w=0.2}{nw}"
@@ -444,7 +444,7 @@ label talk_wowm_aascari:
             extend 4usqss " you of all people have taste."
         n 4fchbgl "But...{w=0.2}{nw}"
         extend 2nllss " yeah,{w=0.2}{nw}"
-        extend 2ndlss " thanks for asking, I guess."
+        extend 2ndlss " thanks for asking,{w=0.6} I guess."
         n 2nchsm "It's kinda nice to get that off my chest."
 
     else:
@@ -454,9 +454,9 @@ label talk_wowm_aascari:
         if persistent._wowmtopics["wowmi_playa_liky_horra"] == True:
             n 4csqfr "Don't expect me to watch one with you or anything."
         if persistent._wowmtopics["wowmi_playa_liky_horra"] == False:
-            n 2ndrss "Glad that we agree on that, at least."
+            n 2ndrss "Glad that we agree on that,{w=0.7} at least."
 
-    return
+    jump ch30_loop
 
 init 5 python:
     registerTopic(
@@ -477,7 +477,7 @@ init 5 python:
 label talk_wowm_takenfromeurobradi:
     if get_topic("talk_wowm_takenfromeurobradi").shown_count > 0:
         n 7tnmajeqmsbr "Huh..?"
-        n 3tsqss "We already talked about this, didn't we?"
+        n 3tsqss "We already talked about this,{w=0.7} didn't we?"
         n 3ndtposbr "..."
         n 1fkrcs "Alright...{w=0.5}{nw}"
         extend 7nkraw " I'll tell you again."
@@ -508,7 +508,7 @@ label talk_wowm_takenfromeurobradi:
     n 3ksrss "And I thought...{w=0.67}{nw}"
     extend 4kdwss " 'wait,{w=0.37} this is exactly what people do to me.'"
     n 6ftlem "People look at me and see a short girl who likes pink and manga."
-    n 2csqan "They don't bother to look deeper, and instead just assumes that I'm {i}childish{/i}."
+    n 2csqan "They don't bother to look deeper,{w=0.6} and instead just assumes that I'm {i}childish{/i}."
     n 3ccsup "And I {i}hate{/i} that."
     n 2cdrun "So I asked myself..."
     extend 4cdwsf " 'why am I doing the same thing to them?'"
@@ -518,17 +518,17 @@ label talk_wowm_takenfromeurobradi:
     n 2kcsss "It's kind of a default thing for me."
     n 6cslfs "The difference is...{w=0.5}{nw}"
     extend 3ccsss " I try to stop myself when it matters."
-    n 7cdlaj "Like back then, I realised something."
+    n 7cdlaj "Like back then,{w=0.5} I realised something."
     n 3ctrpo "If I kept being all judgey and closed off?"
     n 2kdwca "It was gonna add tension to the club."
     n 5csrflsbl "And {i}I{/i} was the one who needed something from them."
-    n 4udttr "I knew that if I continued to be standoffish, no one would wanna help me."
+    n 4udttr "I knew that if I continued to be standoffish,{w=0.9} no one would wanna help me."
     n 4ccsem "So I told myself:{w=0.6}{nw}"
     extend 2cdwaw " 'You don't have to like them right away. But you can't judge them before you know them.'"
     n 7tsqss "And after getting to know them better?"
     n 2kchbssbr "...I found out that I was wrong about all of the prejudiced assumptions I had all along."
-    n 2kllpu "Monika wasn't perfect; she was just trying her best to hold everything together."
-    n 2kcssf "Sayori wasn't just cheerful; she was fighting her own battles."
+    n 2kllpu "Monika wasn't perfect;{w=0.5} she was just trying her best to hold everything together."
+    n 2kcssf "Sayori wasn't just cheerful;{w=0.56} she was fighting her own battles."
     n 7ktraj "And Yuri?{w=0.35}{nw}"
     extend 6kchbg " She's actually really sweet once you get past the whole...{w=0.7}{nw}"
     extend 7cdrss " tough starting."
@@ -542,7 +542,7 @@ label talk_wowm_takenfromeurobradi:
         n 3tdtss "I try to give everyone that same chance after that.{w=0.98}{nw}"
         extend 3kchct " The chance to be more than my first impression."
         n 6kwrss "It's made everything better."
-        extend 4kwmfsl " Including meeting you, [chosen_endearment]."
+        extend 4kwmfsl " Including meeting you,{w=0.7} [chosen_endearment]."
         n 3ndlaj "I mean...{w=0.3}{nw}"
         extend 3tchbg " if I had judged you right away?"
         n 4cdrcsl "I would've missed out on...{w=0.5}{nw}"
@@ -568,10 +568,10 @@ label talk_wowm_takenfromeurobradi:
 
     else:
         n 2tcsaw "So...{w=0.5}{nw}"
-        extend 7cupss " yeah. That's how I did it."
-        n 3ndwss "It's not always easy, but it's worth it."
+        extend 7cupss " yeah.{w=0.2} That's how I did it."
+        n 3ndwss "It's not always easy,{w=0.56} but it's worth it."
 
-    return
+    jump ch30_loop
 #UNFINISHEDDDD
 #YOURE THOUGHTFUL, CARING,
 
@@ -592,8 +592,15 @@ init 5 python:
     )
 
 label talk_wowm_nutakecompliments:
-    $ reason_page = 1
-    if get_topic("talk_wowm_nutakecompliments").shown_count > 0:
+    if get_topic("talk_wowm_nutakecompliments").shown_count >= 5:
+        n "..."
+        n "[player]..."
+        n "You've been at this topic like what...{w=0.6}{nw}"
+        extend " 5 times already?"
+        n "Either you just really wanna compliment me...{w=0.8}{nw}"
+        extend " or "
+        
+    elif get_topic("talk_wowm_nutakecompliments").shown_count > 0:
         n 2tnmsleqm "{cps=21}Eh...?{/cps}"
         n 3tsgbg "This again?"
         n 3nllpo "..."
@@ -616,10 +623,13 @@ label talk_wowm_nutakecompliments:
             n 4ccuemleex "G-{w=0.2}Gorgeous?!"
             n 4cwmwrl "W-{w=0.2}Where did that come from?!"
             show natsuki 2cdlunl
-            menu:
-                "You did tell me to compliment you.":
-                    n 1fbkwrl "S-{w=0.19}shut it!!"
-                    n 2clrpol "I-{w=0.16}I know that!{w=0.4} Obviously!"
+            $ replied = renpy.display_menu([("You did tell me to compliment you.", True)], screen="wowm_compliment_wait")
+            if replied:
+                n 1fbkwrl "S-{w=0.19}shut it!!"
+                n 2clrpol "I-{w=0.16}I know that!{w=0.4} Obviously!"
+            else:
+                n 1fbkwrleex "Don't stare at meee!"
+                n 2fllpofsbr "I know what you're about to say."
             #n 4ccuemleex "..!"
             #n 4cwmwrl "I'm {i}not{/i}!!!"
             #n 1fbkwrl "Are you just making fun of me?!"
@@ -656,20 +666,23 @@ label talk_wowm_nutakecompliments:
             n 2cdlpol "That's such a cheesy word..."
             n 3cwmgsl "I can't believe you said that out loud."
 
-n 2ccspol "...{w=0.5}"
-extend 4cslfslesd "..."
-n 2fcsupl "Mmmnnnn-!"
-n 4fbkgsl "Okay!{w=0.39}{nw}"
-extend 2cllunl " {fast}{cps=0}Okay okay okay{/cps}."
-n 2ccspol "...{w=0.5}Test over,{w=0.58}{nw}"
-extend 2cdrpol " I get your point,{w=0.6}{nw}"
-extend 5clltrl " maybe I {i}do{/i} struggle a little with compliments...{w=0.45}"
-n 2kcsaj "It's just...{w=0.47}"
-$ random_reply = renpy.random.randint(1, 2)
+    # I forgot exactly where but I think it was around here where the lines fell outside a label
+    # I just fixed the spacing a bit so everything is properly contained now -z
 
-if random_reply == 1:
-        n 6tupsl "When someone says something nice to me?"
-        n 1kllpo "I don't really know what to do with it."
+    n 2ccspol "...{w=0.5}"
+    extend 4cslfslesd "..."
+    n 2fcsupl "Mmmnnnn-!"
+    n 4fbkgsl "Okay!{w=0.39}{nw}"
+    extend 2cllunl " {fast}{cps=0}Okay okay okay{/cps}."
+    n 2ccspol "...{w=0.5}Test over,{w=0.58}{nw}"
+    extend 2cdrpol " I get your point,{w=0.6}{nw}"
+    extend 5clltrl " maybe I {i}do{/i} struggle a little with compliments...{w=0.45}"
+    n 2kcsaj "It's just...{w=0.47}"
+    $ random_nucompli = renpy.random.randint(1, 2)
+
+    if random_nucompli == 1:
+        n 6tupsl "When someone says something nice to me..."
+        extend 1kllpo " I don't really know what to do with it."
         n 2kchbg "Like,{w=0.2} my brain kind of just goes...{w=0.6}{nw}"
         extend 7ccsemlesp " uhhhh..?"
         n 4fbkgsl "I just dunno what or how to reply when I'm hit with that!"
@@ -707,7 +720,7 @@ if random_reply == 1:
         n 1nslpo "It's kind of...{w=0.56}{nw}"
         extend 2cdwaj " scary to me.{w=0.47}"
 
-elif random_reply == 2:
+    elif random_nucompli == 2:
         n 2nsraj "I didn't really grow up hearing nice things all that often."
         n 6ttlfl "At most, people praised my cupcakes...{w=0.67}{nw}"
         extend 2ksrbg " but that was kinda it."
@@ -747,26 +760,32 @@ elif random_reply == 2:
         n 1nslsssbr "It's easier than just taking it and saying 'thanks', {w=0.9}{nw}"
         extend 3kchss "for some reason."
 
-n 4ccssl "..."
-n 5udtpo "So...{w=0.41}{nw}"
-extend 4ncsaj " yeah."
-n 2nsqtr "That's the whole tragic backstory."
-n 7ttlaw "Point is,{w=0.4} compliments are...{w=0.4}{nw}"
-extend 2nlrpo " weird{w=0.3} for me."
-#n 7nwdfl "Maybe you feel that way too."
-n 2uklaj "So...{w=0.4} what about you?"
-show natsuki 7twmaweqm
-jump reason_menu
+    n 4ccssl "..."
+    n 5udtpo "So...{w=0.41}{nw}"
+    extend 4ncsaj " yeah."
+    n 2nsqtr "That's the whole tragic backstory."
+    n 7ttlaw "Point is,{w=0.4} compliments are...{w=0.4}{nw}"
+    extend 2nlrpo " weird{w=0.3} for me."
+    #n 7nwdfl "Maybe you feel that way too."
+    n 2uklaj "So...{w=0.4} what about you?"
+    show natsuki 7twmaweqm
+    #jump reason_menu
 
-$ reason_page = 1
+    $ wowm_nucompli_page = 1
 
-label reason_menu:
-    if reason_page == 1:
+    # Either a jump or fall through works for these, up to what you prefer.
+    # Original jump lines are just commented out if you want them -z
+    # FALL THROUGH
+
+# This label name is very generic, I would highly recomend making it more specific to avoid submod
+# conflicts, for example every label of mine that isn't a topic starts with 'zom_' -z
+label wowm_compli_menu:
+    if wowm_nucompli_page == 1:
         menu:
             n "What's {i}your{/i} reason for being bad at receiving compliments?"
 
             "I think that I'm not worthy.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 2knmpu "..."
                 n 2kslfl "I feel you."
                 n 1ccsun "Sometimes...{w=0.15} an unasked-for thought just pops into your mind,{w=0.98}{nw}"
@@ -785,10 +804,11 @@ label reason_menu:
                     extend 3uchbgf "you were already enough."
                     n 4fnmdvf "Don't act like my love fell on you out of nowhere, {w=0.67}{nw}"
                     extend 2kwlbgf "[player],{w=0.3} you earned every bit."
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "I'm afraid of the expectations that come with accepting it.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 7ksrfs "Ahh.{w=0.5} I get that."
                 n 3tdwfr "Like{cps=30}...{/cps}{w=0.5} they say you're good at something{w=0.6} and suddenly you gotta keep proving it."
                 n 1kdlpo "That's a lot of a pressure."
@@ -809,10 +829,11 @@ label reason_menu:
                     extend 4ccssrl " And it's not what I'm staying for, neither."
                     n 4kwmbgl "I'm staying for {i}you{/i}.{w=0.5}{nw}"
                     extend 2uchnvl " Good days and the other ones."
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "I was told to deflect it growing up.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 4kcsfl "I see..."
                 n 4knmsr "Like accepting praise means you're full of yourself,{w=0.67} huh."
                 n 6kwmaj "So you have to learn to brush it off to show that you're 'humble'."
@@ -842,10 +863,11 @@ label reason_menu:
                     n 4kwmssl "So just...{w=0.4}{nw}"
                     extend 3cchgnl " let me say the nice things,{w=0.67} even if you don't wanna accept them yet."
                     n 1uwmdvl "I'm not going anywhere."
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "I just don't know how to respond.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 4uwdem "I know right?"
                 n 3kkrgs "Like...{w=0.3} what are you even supposed to say?"
                 n 7kcsfs "'Thanks' somehow feels weird,{w=0.5} and anything else feels fake."
@@ -870,18 +892,20 @@ label reason_menu:
                     n 2cklawl "That's not the part I care about."
                     n 1kwmbgl "I care that you're here.{w=0.8}{nw}"
                     extend 2uchnvl " That's already enough for me."
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "→ʚ Next page ɞ→":
-                $ reason_page = 2
-                jump reason_menu
+                $ wowm_nucompli_page = 2
+                jump wowm_compli_menu
 
-    elif reason_page == 2:
+    # Changed this to just 'else' to catch weird edge cases, functions the exact same -z
+    else:
         menu:
             n "What's {i}your{/i} reason for being bad at receiving compliments?"
 
             "I think other people are better than me.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 2kcssr "Yeah...{w=0.34} I get that."
                 n 6cdwsf "You look at everyone else and feel like you don't measure up,{w=0.87}{nw}"
                 extend 3ccsfl " like there's some scoreboard you're always losing on."
@@ -896,10 +920,11 @@ label reason_menu:
                     n 6tdtaw "You think I picked you because you scored highest?{w=0.67}"
                     n 4kwmss "I picked you because you're {i}you{/i}."
                     n 2ccspof "I wouldn't trade that for anybody else's best day."
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "I fear it'll be used against me later.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 2cnmfl "Ugh,{w=0.3} yeah."
                 n 2kcsfl "A really valid fear,{w=0.56} sadly."
                 n 1csrem "If nice words came with strings before...{w=0.82}{nw}"
@@ -932,10 +957,11 @@ label reason_menu:
                     extend 3ccsfsl " mean it."
                     n 3kwmbgl "You of all people should know that you don't have to earn my kindness back."
                     n 1knmsml "You're safe here,{w=0.56} alright?"
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "I have low self-worth.":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "true"
+                $ persistent._wowmtopics["no_recieve_complimens"] = True
                 n 3kcssf "I feel that one too."
                 n 3nsrfl "When you don't believe you deserve good things...{w=0.87}{nw}"
                 extend 4ccssr " compliments just sound fake,{w=0.6} like it got handed to the wrong person."
@@ -957,10 +983,11 @@ label reason_menu:
                     extend 2fchgnl " but I'll just keep being right about you.{w=0.7}"
                     extend 4uwlfsl " So let me."
                     n 4cbkwrf "A-{w=0.13}and we don't say say a word about just now,{w=0.9} got that?!"
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "I recieve them just fine!":
-                $ persistent._wowmtopics["no_recieve_complimens"] = "false"
+                $ persistent._wowmtopics["no_recieve_complimens"] = False
                 n 4uwdaw "Wait...{w=0.3} really?"
                 n 2tsqtr "So you're telling me...{w=0.56}{nw}"
                 extend 4tsksk " you don't struggle with compliments at all?"
@@ -975,14 +1002,16 @@ label reason_menu:
                     n 2kcsbg "I'm glad.{w=0.5} One of us should find it easy."
                     n 1cwrgn "So take the win...{w=0.4} for both of us."
                 #$ persistent._wowmtopics["wowmi_playa_complimen_noprob"] = "true"
-                jump after_reason_menu
+                #jump after_reason_menu
+                # FALL THROUGH
 
             "←ʚ Previous page ɞ←":
-                $ reason_page = 1
-                jump reason_menu
+                $ wowm_nucompli_page = 1
+                jump wowm_compli_menu
 
-label after_reason_menu:
-    if persistent._wowmtopics.get("no_recieve_complimens") == "true":
+# Again this label name is too generic, would recomend changing it -z
+label wowm_complipage_dialog:
+    if persistent._wowmtopics.get("no_recieve_complimens"):
         n 4kwmbg "Well...{w=0.3} thanks for sharing that with me."
         n 2ccsdvsbl "It's not always easy to talk about this stuff."
         n 1kdrbg "So...{w=0.25} I appreciate it."
@@ -1015,9 +1044,9 @@ label after_reason_menu:
             n 1kwmssl "So lean on me sometimes,{w=0.5}{nw}"
             extend 2ksgcsl " okay?{w=0.2} [player]?"
 
-    elif persistent._wowmtopics.get("no_recieve_complimens") == "false":
+    else:
         #n 2ccspolesd "..."
-        n 4fsqsm "Geez...{w=0.3} "
+        n 4fsqsm "Geez...{w=0.3}{nw}"
         extend 3tsqss " look at you,{w=0.47} smug as anything.{w=0.6}"
         n 7twmbg "Must be nice being smug about it,{w=0.67} eh?{w=0.6}{nw}"
         extend 3fsqsm " Not having to struggle with compliments."
@@ -1037,12 +1066,101 @@ label after_reason_menu:
             $ chosen_endearment = jn_utils.getRandomEndearment()
             n 2cdrss "I'm glad you don't have to carry what I do with this.{w=0.6}"
             n 2usgsm "That's a good thing,{w=0.85}{nw}"
-            extend 4kcsbg " a really...{w=0.4} good thing."
+            extend 4kcsbg " a really...{w=0.54} good thing."
             n 1cwmbgl "So...{w=0.5} promise me you'll keep accepting the words I mean,{w=0.9} alright?"
-            extend 5cdrbll " Even if they're clumsy sometimes."
+            extend 5cdrbll " Even if they're...{w=0.6} a bit clumsy sometimes."
             n 2fchsml "That's all I need,{w=0.56} [chosen_endearment]."
-        #n 3tlrss "I'm not gonna lie-"
-        #extend 2ccspo " Part of me is jealous.{w=0.56}"
-        #extend 4usgct " But mostly,{w=0.3} I'm just glad.{w=0.5}{nw}"
 
+    # We jump to ch30 here since we have nothing to return to,
+    # similar to the logic used for weather setup -z
+    return
+
+
+screen wowm_compliment_wait(items):
+    zorder 30
+    use choice(items)
+    timer 5.0 action Return(False)
+
+init 5 python hide:
+    condition = "get_topic('talk_wowm_nutakecompliments').shown_count >= 5"
+
+    reassurance = Topic(
+        persistent._topic_database,
+        label="talk_wowm_reasur_worthi",
+        unlocked=True,
+        prompt="I'm feeling unworthy.",
+        category=["Reassurance"],
+        player_says=True,
+        nat_says=False,
+        conditional=condition,
+        affinity_range=(jn_affinity.NORMAL, None),
+        location="classroom"
+    )
+    reassurance.conditional = condition
+    registerTopic(reassurance)
+
+    for label, prompt in (
+        ("compliment_wowm_gorgeous", "You are gorgeous."),
+        ("compliment_wowm_bad_days", "You always make my bad days a little better."),
+        ("compliment_wowm_smile", "Your smile erases every worry I'll ever have."),
+        ("compliment_wowm_lovable", "You're so lovable.")
+    ):
+        compliment = Topic(
+            persistent._compliment_database,
+            label=label,
+            prompt=prompt,
+            unlocked=True,
+            conditional=condition,
+            affinity_range=(jn_affinity.HAPPY, None)
+        )
+        compliment.conditional = condition
+        registerTopic(compliment, topic_group=TOPIC_TYPE_COMPLIMENT)
+
+label talk_wowm_reasur_worthi:
+    if get_topic("talk_wowm_reasur_worthi").shown_count > 0:
+        n 4ccssl "..."
+        n 2knmsl "You're feeling like that again,{w=0.5} huh."
+        n 1cdrfl "Okay.{w=0.4}{nw}"
+        extend " Come here."
+        n 4kwmbg "You don't have to explain it.{w=0.5}"
+        n 2ksqss "Just...{w=0.4}{nw}"
+        extend 2clrss " sit with it for a second.{w=0.5} And then let me talk."
+        extend 1cdreml "'Cause I've got a list."
+        n 2ccssm "Heh,{w=0.23}{nw}"
+        extend " and I'm not gonna run out of things to say."
+    else:
+        n 2knmsl "Dummy Text B"
+
+    return
+
+label compliment_wowm_gorgeous:
+    if get_topic("compliment_wowm_gorgeous").shown_count > 0:
+        n 2tnmbo "Dummy Text C"
+
+    else:
+        n "fuck u"
+    return
+
+label compliment_wowm_bad_days:
+    if get_topic("compliment_wowm_bad_days").shown_count > 0:
+        n 2tnmbo "Dummy Text C"
+
+    else:
+        n "fuck u"
+    return
+
+label compliment_wowm_smile:
+    if get_topic("compliment_wowm_smile").shown_count > 0:
+        n 2tnmbo "Dummy Text C"
+
+    else:
+        n "fuck u"
+    return
+
+label compliment_wowm_lovable:
+    if get_topic("compliment_wowm_lovable").shown_count > 0:
+        n 2tnmbo "Dummy Text C"
+
+    else:
+        n "fuck u"
     return
