@@ -1073,7 +1073,7 @@ label wowm_complipage_dialog:
 
     # We jump to ch30 here since we have nothing to return to,
     # similar to the logic used for weather setup -z
-    return
+    jump ch30_loop
 
 
 screen wowm_compliment_wait(items):
