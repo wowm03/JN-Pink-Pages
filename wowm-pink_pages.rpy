@@ -32,7 +32,7 @@ label talk_wowm_judgemento:
         extend 2tdtfleqm " what?"
         n 7tllfl "Haven't we talked about this before?"
         n 3tsqfs "Hmph...{w=0.46}{nw} "
-        extend 3ccsss "fine, I'll answer you again."
+        extend 3ccsss "fine,{w=0.12} I'll answer you again."
         n 3csrfl "Yes{w=0.3}, they do."
     else:
         n 3ccsgs "Duh!{w=0.15}{nw}"
@@ -63,12 +63,12 @@ label talk_wowm_judgemento:
     n 2ccspuesp "Crickets."
     n 2csgaj "Or worse,{w=0.38}{nw}"
     extend 6cuntr "{i}'I don't need to.{w=0.39} Everyone knows she's gross.'{/i}"
-    n 2ccsfu "Ugh, {w=0.3}{nw}"
-    extend 2fsrem "that attitude makes me so mad."
+    n 2ccsfu "Ugh! {w=0.3}{nw}"
+    extend 2fsrem "That attitude makes me so mad."
     n 2nsqsl "Like, {w=0.3}{nw}"
     extend 4cdtem "congratulations on having zero curiosity and borrowing your opinions from the nearest random person."
-    n 7tsglg "You know what I respect?"
-    n 3nsqfl "Someone who actually{w=0.5}{nw}"
+    n 7tsglg "You know what I respect?{w=0.67}{nw}"
+    extend 3nsqfl " Someone who actually{w=0.5}{nw}"
     extend 6cnmfl " {i}tries{/i}{w=0.7}{nw} "
     extend 2cslpo "something."
     n 2fcsfr "That's it.{w=0.25}{nw}"
@@ -79,7 +79,7 @@ label talk_wowm_judgemento:
     n 6nslaj "I don't like horror manga.{w=0.5}{nw} "
     extend 3ksgss "Doesn't mean horror manga is bad.{w=0.7}{nw}"
     extend 3ckrpo " It's just not for me."
-    n 6ccsss "See how easy that is?{w=0.5} People act like disliking something means it's objectively garbage."
+    n 6ccsss "See how easy that is?{w=0.59} People act like disliking something means it's objectively garbage."
     n 1knmaj "You don't have to like what I like."
     n 2flraj "Just don't be a jerk about things you haven't even tried."
     n 2fcssf "..."
@@ -1135,10 +1135,11 @@ label talk_wowm_reasur_worthi:
 
 label compliment_wowm_gorgeous:
     if get_topic("compliment_wowm_gorgeous").shown_count > 0:
-        n 2tnmbo "Dummy Text C"
+
 
     else:
-        n "fuck u"
+        n 2tnmbo "{cps=29}......{/cps}"
+        n "I bet you're {i}sooo{/i} happy that this"
     return
 
 label compliment_wowm_bad_days:
