@@ -593,12 +593,23 @@ init 5 python:
 
 label talk_wowm_nutakecompliments:
     if get_topic("talk_wowm_nutakecompliments").shown_count >= 5:
-        n "..."
-        n "[player]..."
-        n "You've been at this topic like what...{w=0.6}{nw}"
-        extend " 5 times already?"
-        n "Either you just really wanna compliment me...{w=0.8}{nw}"
-        extend " or "
+        $ nutakecompliment_visit_count = get_topic("talk_wowm_nutakecompliments").shown_count
+        $ rando_nutakecompliments_intro = renpy.random.randint(1, 2)
+        if rando_nutakecompliments_intro == 1:
+            n 1tnmpuesp "..."
+            n 3tdtfl "[player]..."
+            n 3tsqajeqm "You've been at this topic like what...{w=0.6}{nw}"
+            extend 6tchbgsbl " [nutakecompliment_visit_count] times already?"
+            n 2csrsslsbl "Either you just really wanna compliment me...{w=0.8}{nw}"
+            n 2clrlgsbr "Or you wanna hear all the other answers I have for other choices I have for you,{w=0.8} huh."
+            n 4fcsdvsbr "Either way..."
+
+        elif: rando_nutakecompliments_intro == 2:
+            n 3tsqajeqm "{cps=21}...Uh?{/cps}"
+            n 2tsqdv "Pretty sure we've had this conversation already..."
+            extend 7ttrlg " Wouldn't you agree?"
+            n 2fchsm "Ehehe!"
+            n 2ckrsg "Fine...{w=0.1} fine..."
 
     elif get_topic("talk_wowm_nutakecompliments").shown_count > 0:
         n 2tnmsleqm "{cps=21}Eh...?{/cps}"
@@ -664,7 +675,7 @@ label talk_wowm_nutakecompliments:
             n 4uskgsl "W-{w=0.19}wha-?!"
             n 2cwdeml "L-{w=0.19}lovable?{w=0.5}"
             n 2cdlpol "That's such a cheesy word..."
-            n 3cwmgsl "I can't believe you said that out loud."
+            n 3cwmgsl "I can't believe you said that out loud!"
 
     # I forgot exactly where but I think it was around here where the lines fell outside a label
     # I just fixed the spacing a bit so everything is properly contained now -z
@@ -1135,7 +1146,7 @@ label talk_wowm_reasur_worthi:
 
 label compliment_wowm_gorgeous:
     if get_topic("compliment_wowm_gorgeous").shown_count > 0:
-
+        n 2tnmbo "{cps=29}......{/cps}"
 
     else:
         n 2tnmbo "{cps=29}......{/cps}"
