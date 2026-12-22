@@ -604,7 +604,7 @@ label talk_wowm_nutakecompliments:
             n 2clrlgsbr "Or you wanna hear all the other answers I have for other choices I have for you,{w=0.8} huh."
             n 4fcsdvsbr "Either way..."
 
-        elif: rando_nutakecompliments_intro == 2:
+        elif rando_nutakecompliments_intro == 2:
             n 3tsqajeqm "{cps=21}...Uh?{/cps}"
             n 2tsqdv "Pretty sure we've had this conversation already..."
             extend 7ttrlg " Wouldn't you agree?"
@@ -1136,7 +1136,7 @@ label talk_wowm_reasur_worthi:
         n 4kwmbg "You don't have to explain it.{w=0.5}"
         n 2ksqss "Just...{w=0.4}{nw}"
         extend 2clrss " sit with it for a second.{w=0.5} And then let me talk."
-        extend 1cdreml "'Cause I've got a list."
+        extend 1cdreml " 'Cause I've got a list."
         n 2ccssm "Heh,{w=0.23}{nw}"
         extend " and I'm not gonna run out of things to say."
     else:
