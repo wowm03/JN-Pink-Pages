@@ -595,8 +595,8 @@ label talk_wowm_nutakecompliments:
     if get_topic("talk_wowm_nutakecompliments").shown_count >= 5:
 		$ random_nutakecompliments_intro = renpy.random.randint(1, 2)
 		if random_nutakecompliments_intro == 1:
-        n "..."
-        n "[player]..."
+        n 1tnmpueqm "..."
+        n 7tdtaj "[player]..."
         n "You've been at this topic like what...{w=0.6}{nw}"
         extend " 5 times already?"
         n "Either you just really wanna compliment me...{w=0.8}{nw}"
