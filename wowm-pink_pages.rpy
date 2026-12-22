@@ -1130,7 +1130,7 @@ label talk_wowm_reasur_worthi:
         n 4kwmbg "You don't have to explain it.{w=0.5}"
         n 2ksqss "Just...{w=0.4}{nw}"
         extend 2clrss " sit with it for a second.{w=0.5} And then let me talk."
-        extend 1cdreml "'Cause I've got a list."
+        extend 1cdreml " 'Cause I've got a list."
         n 2ccssm "Heh,{w=0.23}{nw}"
         extend " and I'm not gonna run out of things to say."
     else:
